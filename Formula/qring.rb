@@ -1,11 +1,11 @@
 class Qring < Formula
   desc "Quantum keyring for AI coding tools — secrets, superposition, entanglement, MCP"
   homepage "https://qring.i4c.studio"
-  url "https://registry.npmjs.org/@i4ctime/q-ring/-/q-ring-0.19.2.tgz"
-  sha256 "3fb6b8d39bc26026246846ec23612228a4656f00de5e52a1e0abb6b6385a3eae"
+  url "https://registry.npmjs.org/@i4ctime/q-ring/-/q-ring-0.20.0.tgz"
+  sha256 "02f880ba8d968e6e0ef5330d96c44619183fdf774169a7cd53039a40c1d93267"
   license "AGPL-3.0-only"
 
-  depends_on "node@22"
+  depends_on "node@24"
 
   def install
     system "npm", "install", *std_npm_args
@@ -14,6 +14,6 @@ class Qring < Formula
 
   test do
     # `qring --version` prints the bare version (Commander default).
-    assert_match "0.19.2", shell_output("#{bin}/qring --version")
+    assert_match "0.20.0", shell_output("#{bin}/qring --version")
   end
 end
